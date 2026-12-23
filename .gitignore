@@ -1,0 +1,14 @@
+# Konfigurasi lokal (berisi WiFi dan kredensial perangkat)
+esp32-*/config.h
+
+# Hasil build Arduino/arduino-cli
+esp32-*/build/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
